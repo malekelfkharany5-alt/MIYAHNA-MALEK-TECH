@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071522">
+<meta name="description" content="مِيَاهُنَا — منصة تعليمية تفاعلية للتوعية بالمياه وأهداف المشروع ومشكلاته وحلولها.">
+<title>مِيَاهُنَا | MALEK TECH</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06131f;--panel:#0c2030;--panel2:#10283a;--line:#1d3b50;--text:#eaf5fa;--muted:#9bb2c0;--cyan:#42d6d0;--blue:#4c9eff;--gold:#d6b477;--danger:#ff8585;--green:#79d9ad;--shadow:0 24px 70px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#12344a 0,transparent 34%),radial-gradient(ellipse at 8% 32%,#0b2934 0,transparent 28%),var(--bg);color:var(--text);font-family:"Cairo",sans-serif;line-height:1.85}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1180px,92%);margin:auto}.top{position:sticky;top:0;z-index:10;background:#06131fe8;backdrop-filter:blur(18px);border-bottom:1px solid #1c394b}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border:1px solid #4ddbd2;border-radius:14px;display:grid;place-items:center;color:var(--cyan);font-size:22px;box-shadow:0 0 24px #42d6d022}.brand b{font-size:18px;letter-spacing:.3px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;line-height:1.2}.links{display:flex;gap:22px;color:#bdd0da;font-size:13px}.links a:hover{color:var(--cyan)}.navbtn{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:10px}.hero{padding:78px 0 60px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.25;margin:16px 0}.hero h1 span{color:var(--cyan)}.lead{color:#b5c8d2;font-size:17px;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:1px solid #3eaaa9;background:linear-gradient(135deg,#37c9c2,#168b9a);color:#031820;padding:12px 22px;border-radius:12px;font-weight:800;cursor:pointer;box-shadow:0 12px 32px #21bcb52a}.btn.alt{background:#102638;color:#dcecf3;border-color:#31536a;box-shadow:none}.hero-art{min-height:390px;border:1px solid #255066;border-radius:28px;background:linear-gradient(145deg,#12384b,#0b1c2b 65%);position:relative;overflow:hidden;box-shadow:var(--shadow);display:grid;place-items:center}.orb{width:245px;height:245px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b5ffff,#37c8c4 18%,#147b9b 48%,#0a3047 70%);box-shadow:0 0 90px #29c8d466,inset -25px -25px 45px #00152288;position:relative}.orb:before,.orb:after{content:"";position:absolute;border:1px solid #74e6df77;border-radius:50%;inset:-34px;transform:rotateX(68deg) rotateZ(-25deg)}.orb:after{inset:-65px;transform:rotateX(70deg) rotateZ(35deg)}.orbit-label{position:absolute;bottom:22px;right:24px;color:#a7c4d0;font-size:12px}.float{position:absolute;padding:10px 14px;border:1px solid #2c5669;background:#0b1d2ddd;border-radius:12px;font-size:12px;color:#d5e8ee;box-shadow:var(--shadow)}.f1{top:28px;left:24px}.f2{right:20px;top:100px}.f3{left:30px;bottom:72px}.section{padding:64px 0}.sectionhead{margin-bottom:28px}.sectionhead .eyebrow{display:block}.sectionhead h2{font-size:30px;margin:5px 0}.sectionhead p{color:var(--muted);margin:0;max-width:760px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#10283a,#0b1d2b);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 35px #0002}.card .ico{width:42px;height:42px;border-radius:13px;background:#173e4c;color:var(--cyan);display:grid;place-items:center;font-size:20px;margin-bottom:12px}.card h3{margin:0 0 8px;font-size:18px}.card p{color:#a9bdc8;font-size:13px;margin:0}.problem{display:grid;grid-template-columns:1fr 1fr;gap:20px}.problem .card{padding:28px}.tag{display:inline-block;border:1px solid #3a5667;border-radius:99px;padding:3px 10px;color:#9ec5d1;font-size:11px;margin-bottom:12px}.solution{border-color:#287b78;background:linear-gradient(145deg,#103a3c,#0b202e)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}.stat{padding:18px;border:1px solid var(--line);border-radius:15px;background:#0b1e2c}.stat b{font-size:23px;color:var(--cyan);display:block}.stat span{font-size:11px;color:var(--muted)}.note{border-right:3px solid var(--gold);padding:12px 16px;background:#2b261b66;color:#d9c9a9;border-radius:8px;font-size:12px;margin-top:18px}.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:20px;border:1px solid var(--line);border-radius:16px;background:#0c2030}.step:before{counter-increment:s;content:"0" counter(s);color:var(--cyan);font-weight:900;font-size:20px}.step h3{font-size:15px;margin:8px 0 3px}.step p{font-size:12px;color:var(--muted);margin:0}.toolbox{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px}.formbox,.listbox{background:#0c2030;border:1px solid var(--line);border-radius:18px;padding:22px}.field{margin:12px 0}.field label{display:block;font-size:12px;color:#b8cbd5;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;background:#071722;color:#eaf5fa;border:1px solid #29495d;border-radius:10px;padding:11px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--cyan)}.field textarea{min-height:88px;resize:vertical}.formbox .btn{width:100%;margin-top:8px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.filter{background:#102b3b;border:1px solid #2a4c60;color:#c7dbe4;border-radius:9px;padding:6px 11px;font-size:11px;cursor:pointer}.filter.active{background:#1a5a60;color:#dffffc;border-color:#3ccac3}.report{border:1px solid #244357;background:#0a1b28;border-radius:12px;padding:13px;margin:10px 0}.reporttop{display:flex;justify-content:space-between;gap:10px}.report strong{font-size:13px}.report small{color:var(--muted);font-size:10px}.status{font-size:10px;color:#f1d18e;border:1px solid #67532c;padding:2px 8px;border-radius:99px;white-space:nowrap}.empty{color:var(--muted);font-size:13px;padding:24px;text-align:center}.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq details{background:#0d2231;border:1px solid var(--line);padding:16px;border-radius:13px}.faq summary{cursor:pointer;font-weight:700;font-size:14px}.faq p{color:var(--muted);font-size:12px;margin-bottom:0}.footer{border-top:1px solid var(--line);padding:28px 0;color:#8fa8b5;font-size:11px}.footrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footrow b{color:#dcebf1;letter-spacing:2px}.toast{position:fixed;bottom:22px;left:22px;background:#153b43;border:1px solid #3abeb5;color:#eaffff;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);opacity:0;transform:translateY(12px);transition:.25s;z-index:20;pointer-events:none}.toast.show{opacity:1;transform:none}.muted{color:var(--muted)}@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:300px}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.toolbox{grid-template-columns:1fr}}@media(max-width:600px){.links{display:none;position:absolute;top:75px;right:4%;left:4%;background:#0b2030;border:1px solid var(--line);padding:15px;border-radius:14px;flex-direction:column;gap:10px}.links.open{display:flex}.navbtn{display:block}.grid,.problem,.faq{grid-template-columns:1fr}.hero h1{font-size:42px}.section{padding:45px 0}.steps{gap:9px}.step{padding:14px}.stats{gap:8px}.stat{padding:13px}.float{font-size:10px}.orb{width:190px;height:190px}}
+
+/* MIYAHNA 2.0 additions */
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.info-panel{background:linear-gradient(145deg,#102b3c,#0a1c2a);border:1px solid var(--line);border-radius:18px;padding:22px}
+.info-panel h3{margin:0 0 8px}.info-panel p,.info-panel li{color:#afc3ce;font-size:13px}
+.info-panel ul{padding-right:20px;margin-bottom:0}
+.searchbar{width:100%;background:#071722;color:var(--text);border:1px solid #29495d;border-radius:12px;padding:13px;margin:8px 0 18px}
+.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.pill{border:1px solid #31546a;border-radius:99px;padding:5px 11px;color:#bcd2dc;font-size:11px}
+.tool-result{margin-top:12px;border:1px solid #2c5963;background:#0b2932;border-radius:12px;padding:14px;color:#d9f8f4;font-size:13px}
+.quiz-option{display:block;width:100%;text-align:right;margin:8px 0;background:#0a1b28;color:#dcebf1;border:1px solid #29495d;border-radius:10px;padding:10px 13px;cursor:pointer}
+.quiz-option:hover{border-color:var(--cyan)}
+.quiz-option:disabled{opacity:.75;cursor:default}
+.meter{height:10px;background:#173344;border-radius:99px;overflow:hidden;margin:12px 0}
+.meter span{display:block;height:100%;background:linear-gradient(90deg,#42d6d0,#4c9eff);width:0;transition:width .3s}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px}
+.data-table{width:100%;border-collapse:collapse;min-width:540px;font-size:12px}
+.data-table th,.data-table td{padding:12px;text-align:right;border-bottom:1px solid var(--line)}
+.data-table th{color:var(--cyan);background:#10283a}
+.data-table td{color:#b8cbd5}
+.small-btn{background:#102b3b;color:#d8edf2;border:1px solid #31536a;border-radius:9px;padding:7px 11px;cursor:pointer}
+.report-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+@media(max-width:700px){.kpi-grid{grid-template-columns:1fr}.sectionhead h2{font-size:25px}}
+
+@media print{.top,.actions,.formbox,.filters,.report-actions,.toast{display:none!important}body{background:white;color:#111}.card,.info-panel,.report{background:white;color:#111;box-shadow:none;border-color:#bbb}.card p,.info-panel p,.report p{color:#333}.section{padding:18px 0}}
+
+/* Competition rubric improvements */
+.objective-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.objective-card{background:linear-gradient(145deg,#102b3b,#0a1b29);border:1px solid var(--line);border-radius:17px;padding:20px}
+.objective-card .num{display:inline-grid;place-items:center;width:35px;height:35px;border-radius:11px;background:#164451;color:#65e0d7;font-weight:800;margin-bottom:12px}
+.objective-card h3{margin:0 0 7px;font-size:16px}.objective-card p{font-size:13px;color:#b6c9d3;margin:0}
+.visual-stage{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 40%,#164457,#081a29 72%);border:1px solid #285064;border-radius:22px;padding:22px;min-height:290px}
+.water-diagram{width:100%;max-width:720px;display:block;margin:auto}
+.water-diagram .flowline{stroke-dasharray:9 10;animation:waterFlow 2.4s linear infinite}
+.water-diagram .drop{transform-origin:center;animation:dropBob 2s ease-in-out infinite}
+.water-diagram .drop:nth-of-type(2){animation-delay:.4s}.water-diagram .drop:nth-of-type(3){animation-delay:.8s}
+@keyframes waterFlow{to{stroke-dashoffset:-76}}
+@keyframes dropBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.media-controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.media-caption{text-align:center;color:#c2d5df;font-size:13px;max-width:720px;margin:10px auto 0}
+.quick-nav{position:fixed;left:16px;bottom:16px;z-index:40;display:flex;gap:8px}
+.quick-nav a,.quick-nav button{border:1px solid #3b6575;background:#0c2635;color:#e4f7fa;border-radius:12px;padding:10px 13px;text-decoration:none;font-size:12px;box-shadow:0 8px 25px #0005;cursor:pointer}
+.quick-nav a:hover,.quick-nav button:hover{background:#164456}
+.goal-banner{border:1px solid #28616b;background:linear-gradient(100deg,#0c2735,#123e48);border-radius:16px;padding:16px;color:#d9f4f3;margin-top:18px}
+@media(max-width:760px){.objective-grid{grid-template-columns:1fr}.visual-stage{padding:10px;min-height:220px}.quick-nav{left:8px;bottom:8px}.quick-nav a,.quick-nav button{padding:9px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.water-diagram .flowline,.water-diagram .drop{animation:none}}
+
+</style></head>
+<body>
+<header class="top"><div class="wrap nav"><a class="brand" href="#home"><div class="mark">◉</div><div><b>مِيَاهُنَا</b><small>MALEK TECH • IMPACT PROJECT</small></div></a><button class="navbtn" id="menuBtn" aria-label="فتح القائمة">☰</button><nav class="links" id="links"><a href="#problem">المشكلة والحل</a><a href="#objectives">أهداف المشروع</a><a href="#media">عرض بصري</a><a href="#knowledge">موسوعة المياه</a><a href="#egypt">المياه في مصر</a><a href="#tools">أدوات تفاعلية</a><a href="#workflow">آلية العمل</a><a href="#reports">مركز البلاغات</a><a href="#guide">دليل الاستخدام</a><a href="#sources">المراجع</a></nav></div></header>
+<main id="home">
+<section class="wrap hero"><div><div class="eyebrow">WATER AWARENESS • COMMUNITY ACTION</div><h1>المياه ليست مجرد مورد…<br><span>إنها مسؤولية مشتركة.</span></h1><p class="lead">مِيَاهُنَا منصة معرفية وتنظيمية تساعد المجتمع على فهم تحديات المياه، وتوثيق الملاحظات، ونشر الوعي، وتحويل المعلومات إلى خطوات عملية أكثر تنظيمًا.</p><div class="actions"><a class="btn" href="#problem">اكتشف المشكلة والحل ←</a><a class="btn alt" href="#reports">افتح مركز البلاغات</a></div></div><div class="hero-art"><div class="orb"></div><div class="float f1">◈ معرفة موثوقة</div><div class="float f2">◎ تنظيم مجتمعي</div><div class="float f3">⌁ حماية الموارد</div><div class="orbit-label">MIYAHNA / WATER FOR TOMORROW</div></div></section>
+<section class="section"><div class="wrap"><div class="stats"><div class="stat"><b>01</b><span>افهم التحدي</span></div><div class="stat"><b>02</b><span>وثّق الملاحظة</span></div><div class="stat"><b>03</b><span>نظّم المعلومات</span></div><div class="stat"><b>04</b><span>انشر الوعي</span></div></div></div></section>
+<section class="section" id="problem"><div class="wrap"><div class="sectionhead"><span class="eyebrow">THE CHALLENGE / THE RESPONSE</span><h2>المشكلة التي نواجهها… والحل الذي نقدمه</h2><p>تحديات المياه متعددة، ولا يمكن حلها بمعلومة واحدة أو إجراء منفرد. البداية الصحيحة هي الفهم والتوثيق والرجوع إلى الجهات المختصة.</p></div><div class="problem"><article class="card"><span class="tag">التحدي</span><h3>لماذا تصبح المياه قضية معقدة؟</h3><p>قد تواجه بعض المناطق تغيرًا في طعم المياه أو رائحتها أو لونها، أو ارتفاعًا في الملوحة، أو انقطاعًا متكررًا، أو ضعفًا في خدمات الصرف. وقد تختلط الملاحظات الفردية بالمعلومات غير الدقيقة، فيصعب تحديد طبيعة المشكلة ومسار التعامل معها.</p><ul class="muted"><li>نقص الوعي بالفروق بين أنواع مشكلات المياه.</li><li>تشتت البلاغات وصعوبة متابعة ما تم بشأنها.</li><li>الاعتماد أحيانًا على الانطباع بدل القياس والتحليل.</li><li>ضعف المعرفة بطرق ترشيد المياه وحماية المصادر.</li></ul></article><article class="card solution"><span class="tag">الحل المقترح</span><h3>منصة واحدة تجمع المعرفة والتنظيم</h3><p>تقدم مِيَاهُنَا محتوى مبسطًا عن المياه، ونموذجًا لتسجيل الملاحظات المجتمعية، وتصنيفًا واضحًا لأنواع المشكلات، وسجلًا يساعد على ترتيب البلاغات ومراجعتها، مع توجيه المستخدم إلى الجهات الرسمية عند الحاجة.</p><ul class="muted"><li>توعية علمية بلغة سهلة ومصادر قابلة للتحقق.</li><li>نموذج موحد لتوثيق المكان ونوع الملاحظة.</li><li>تصنيف البلاغات لتسهيل فهمها ومراجعتها.</li><li>تنبيه واضح بأن البلاغ ليس تحليلًا معمليًا.</li></ul></article></div><div class="note">تنبيه علمي مهم: لا تستطيع المنصة تحديد صلاحية المياه للشرب أو قياس الملوحة من خلال البلاغ وحده. يلزم تحليل معتمد أو قياس بأداة مناسبة، وتُترك قرارات السلامة للجهات المختصة.</div></div></section>
+
+<section class="section" id="objectives"><div class="wrap">
+<div class="sectionhead"><span class="eyebrow">PROJECT OBJECTIVES</span><h2>أهداف مشروع مِيَاهُنَا</h2><p>أهداف واضحة يمكن ملاحظتها من خلال محتوى المنصة وأدواتها.</p></div>
+<div class="objective-grid">
+<article class="objective-card"><span class="num">01</span><h3>نشر الوعي العلمي</h3><p>تبسيط مفاهيم المياه وجودتها ومشكلاتها، وتصحيح المفاهيم الشائعة بمعلومات موثوقة.</p></article>
+<article class="objective-card"><span class="num">02</span><h3>تنظيم الملاحظات</h3><p>توفير نموذج موحد يساعد المستخدم على وصف الملاحظة وتحديد نوعها وتاريخها ومكانها العام.</p></article>
+<article class="objective-card"><span class="num">03</span><h3>تشجيع الترشيد</h3><p>توضيح أثر السلوكيات اليومية وتقديم حاسبة تعليمية لتقدير كميات المياه الممكن توفيرها.</p></article>
+<article class="objective-card"><span class="num">04</span><h3>تنمية الثقافة المائية</h3><p>تعريف المستخدم بمصطلحات مثل الملوحة والعسر والعكارة والتحلية والتوصيل الكهربائي.</p></article>
+<article class="objective-card"><span class="num">05</span><h3>دعم التصرف المسؤول</h3><p>توجيه المستخدم إلى التوثيق والتواصل مع الجهات المختصة بدل التخمين أو المعالجة العشوائية.</p></article>
+<article class="objective-card"><span class="num">06</span><h3>ربط المعرفة بالتطبيق</h3><p>الجمع بين الموسوعة والاختبار والبحث وسجل الملاحظات في تجربة تعليمية واحدة.</p></article>
+</div>
+<div class="goal-banner"><strong>النتيجة المستهدفة:</strong> مستخدم أكثر وعيًا بالمياه، قادر على وصف الملاحظة بدقة، وفاهم للفرق بين التوعية والتحليل الفني المعتمد.</div>
+</div></section>
+
+<section class="section" id="media"><div class="wrap">
+<div class="sectionhead"><span class="eyebrow">MULTIMEDIA LEARNING</span><h2>عرض بصري متحرك: رحلة المياه</h2><p>وسيلة تعليمية متحركة توضح بصورة مبسطة انتقال المياه بين التبخر والتكاثف والهطول والتجمع.</p></div>
+<div class="visual-stage">
+<svg class="water-diagram" viewBox="0 0 760 300" role="img" aria-labelledby="waterTitle waterDesc">
+<title id="waterTitle">رسم متحرك لدورة المياه</title><desc id="waterDesc">الشمس تسخن سطح الماء فيتصاعد البخار، ثم يتكاثف في السحب ويهطل المطر ويعود الماء إلى الأنهار والبحار.</desc>
+<defs>
+<linearGradient id="seaGrad" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#28b9c2"/><stop offset="1" stop-color="#12617a"/></linearGradient>
+<linearGradient id="skyGrad" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#1d5369"/><stop offset="1" stop-color="#102a40"/></linearGradient>
+</defs>
+<rect x="8" y="8" width="744" height="284" rx="18" fill="url(#skyGrad)" opacity=".7"/>
+<circle cx="105" cy="74" r="34" fill="#f4c96c"/>
+<g stroke="#f4c96c" stroke-width="4" stroke-linecap="round"><path d="M105 22v-12M105 126v-12M53 74H41M169 74h-12M68 37l-9-9M151 119l-9-9M142 37l9-9M68 111l-9 9"/></g>
+<path d="M0 224 Q110 202 220 225 T440 224 T760 219 V300 H0Z" fill="url(#seaGrad)"/>
+<path d="M0 224 Q110 202 220 225 T440 224 T760 219" fill="none" stroke="#71e5df" stroke-width="3"/>
+<g fill="#d8f1f5" opacity=".92"><ellipse cx="390" cy="72" rx="62" ry="25"/><ellipse cx="350" cy="84" rx="38" ry="22"/><ellipse cx="430" cy="87" rx="42" ry="20"/><ellipse cx="585" cy="103" rx="55" ry="22"/><ellipse cx="550" cy="112" rx="32" ry="18"/><ellipse cx="625" cy="115" rx="36" ry="17"/></g>
+<g stroke="#67e2e0" stroke-width="4" fill="none" stroke-linecap="round"><path class="flowline" d="M220 205 Q205 150 245 112 Q278 78 310 89"/><path class="flowline" d="M470 115 Q510 135 525 175 Q536 202 560 216"/></g>
+<g class="drop" fill="#74e6ef"><path d="M350 140 C350 140 337 159 337 169a13 13 0 0 0 26 0c0-10-13-29-13-29Z"/></g>
+<g class="drop" fill="#74e6ef"><path d="M400 150 C400 150 387 169 387 179a13 13 0 0 0 26 0c0-10-13-29-13-29Z"/></g>
+<g class="drop" fill="#74e6ef"><path d="M450 140 C450 140 437 159 437 169a13 13 0 0 0 26 0c0-10-13-29-13-29Z"/></g>
+<g font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#f1fbff">
+<text x="105" y="174" text-anchor="middle">الشمس</text><text x="390" y="35" text-anchor="middle">التكاثف</text><text x="585" y="158" text-anchor="middle">الهطول</text><text x="380" y="265" text-anchor="middle">تجمع المياه</text><text x="245" y="125" text-anchor="middle">التبخر</text>
+</g></svg>
+<div class="media-caption" id="mediaCaption">1. التبخر: تسخّن الشمس المياه فيتحول جزء منها إلى بخار يصعد إلى الهواء.</div>
+<div class="media-controls"><button class="btn" type="button" id="playMedia">تشغيل الشرح</button><button class="btn alt" type="button" id="pauseMedia">إيقاف</button><button class="btn alt" type="button" id="restartMedia">إعادة من البداية</button></div>
+</div>
+<div class="note">هذا رسم توضيحي تعليمي لدورة المياه، وليس محاكاة للأحوال الجوية أو قياسًا لكمية المياه في منطقة معينة.</div>
+</div></section>
+
+<section class="section" id="knowledge"><div class="wrap"><div class="sectionhead"><span class="eyebrow">WATER KNOWLEDGE HUB</span><h2>موسوعة المياه: افهم قبل أن تحكم</h2><p>معلومات أساسية تساعدك على تمييز المشكلة، وفهم أسبابها المحتملة، ومعرفة التصرف المسؤول.</p></div><div class="grid">
+<article class="card"><div class="ico">≈</div><h3>ما المقصود بملوحة المياه؟</h3><p>وجود أملاح ذائبة في الماء. تختلف تراكيزها طبيعيًا بحسب مصدر المياه والتكوينات الجيولوجية، وقد ترتفع نتيجة عوامل طبيعية أو بشرية. لا يمكن تقديرها بدقة من الطعم وحده.</p></article>
+<article class="card"><div class="ico">◌</div><h3>المياه الجوفية</h3><p>مياه تتجمع داخل مسامات وشقوق الصخور والتربة. تتأثر جودتها بطبيعة الطبقات الجيولوجية، ومعدلات السحب، ومصادر التلوث، ولذلك تحتاج إلى متابعة وتحاليل دورية.</p></article>
+<article class="card"><div class="ico">⌁</div><h3>التلوث المائي</h3><p>تغير في الخصائص الفيزيائية أو الكيميائية أو البيولوجية للمياه بما قد يضر الإنسان أو البيئة. من مصادره المحتملة الصرف غير المعالج، والمخلفات الصناعية والزراعية.</p></article>
+<article class="card"><div class="ico">◉</div><h3>العسر والترسبات</h3><p>يرتبط عسر الماء غالبًا بوجود الكالسيوم والمغنيسيوم. قد يسبب ترسبات داخل المواسير والأجهزة، لكنه لا يساوي تلقائيًا وجود تلوث أو خطر صحي.</p></article>
+<article class="card"><div class="ico">↯</div><h3>تغير اللون أو الرائحة</h3><p>قد ينتج عن أعمال صيانة أو صدأ أو مواد عضوية أو أسباب أخرى. لا ينبغي افتراض السبب دون فحص. أبلغ الجهة المختصة إذا لاحظت تغيرًا غير معتاد.</p></article>
+<article class="card"><div class="ico">♧</div><h3>ترشيد الاستهلاك</h3><p>إصلاح التسربات، وإغلاق الصنبور عند عدم الحاجة، واستخدام أدوات موفرة، وري النباتات في الأوقات المناسبة، كلها ممارسات تقلل الهدر وتحافظ على المورد.</p></article>
+</div></div></section>
+
+<section class="section" id="egypt"><div class="wrap">
+<div class="sectionhead"><span class="eyebrow">EGYPT WATER CONTEXT</span><h2>المياه في مصر: الصورة الأكبر</h2>
+<p>فهم التحدي يبدأ من معرفة مصادر المياه، وأوجه الاستخدام، والضغوط التي تؤثر في الكمية والجودة. هذه معلومات توعوية عامة وليست بيانات لحظية عن قرية أو محافظة بعينها.</p></div>
+<div class="grid">
+<article class="card"><div class="ico">🌊</div><h3>نهر النيل</h3><p>يمثل النيل موردًا رئيسيًا للمياه العذبة في مصر، وتُدار موارده عبر منظومة تشمل التخزين والنقل والمعالجة والتوزيع. الحفاظ عليه مسؤولية مشتركة.</p></article>
+<article class="card"><div class="ico">💧</div><h3>المياه الجوفية</h3><p>توجد خزانات جوفية متعددة تختلف في العمق والتجدد والملوحة. بعض الخزانات تتجدد بالتغذية الطبيعية، بينما قد تكون أخرى محدودة التجدد؛ لذا يلزم تقييم كل خزان على حدة.</p></article>
+<article class="card"><div class="ico">♻</div><h3>إعادة الاستخدام</h3><p>يمكن معالجة مياه الصرف وفق معايير محددة ثم إعادة استخدامها في أغراض مناسبة. نوع المعالجة وجودة المياه والغرض النهائي أمور لا يجوز تجاوزها.</p></article>
+<article class="card"><div class="ico">🏭</div><h3>التحلية</h3><p>تزيل تقنيات التحلية جزءًا كبيرًا من الأملاح الذائبة، لكنها تحتاج إلى طاقة وتشغيل وصيانة وإدارة آمنة للمياه المركزة الناتجة.</p></article>
+<article class="card"><div class="ico">🌾</div><h3>الزراعة والري</h3><p>الزراعة من الاستخدامات المهمة للمياه. تحسين كفاءة الري، وصيانة القنوات، واختيار الممارسات المناسبة للتربة والمحصول يساعد في تقليل الفاقد.</p></article>
+<article class="card"><div class="ico">🏘</div><h3>المياه داخل المجتمعات</h3><p>قد تتأثر الخدمة بالتسربات أو الأعطال أو جودة الشبكات الداخلية أو تغيرات المصدر. تحديد السبب يتطلب فحصًا فنيًا، لا التخمين.</p></article>
+</div>
+<div class="note">ملاحظة منهجية: لا تعرض هذه الصفحة أرقامًا وطنية متغيرة دون سنة مرجعية ومصدر واضح. عند إعداد نسخة المسابقة النهائية، تُضاف أحدث الأرقام من الجهات الرسمية مع تاريخ النشر.</div>
+<div class="kpi-grid">
+<div class="info-panel"><h3>الكمية</h3><p>هل المورد متاح بالقدر الكافي؟ تُدرس الموارد والطلب والفواقد ومعدلات السحب.</p></div>
+<div class="info-panel"><h3>الجودة</h3><p>هل الخصائص الفيزيائية والكيميائية والميكروبية ضمن المعايير المناسبة للاستخدام؟</p></div>
+<div class="info-panel"><h3>الإدارة</h3><p>هل توجد متابعة وصيانة وقياس وتوعية وتنسيق بين الجهات والمستخدمين؟</p></div>
+</div>
+</div></section>
+
+<section class="section" id="deep"><div class="wrap">
+<div class="sectionhead"><span class="eyebrow">SCIENCE EXPLAINED</span><h2>دليل علمي مبسّط لمشكلات المياه</h2><p>أعراض المياه قد تتشابه، لكن أسبابها مختلفة. لا يمكن تشخيص السلامة بالنظر أو الرائحة أو الطعم وحدها.</p></div>
+<div class="grid">
+<article class="card"><h3>الأملاح الذائبة TDS</h3><p>مؤشر لمجموع المواد الذائبة في الماء، ويُعبّر عنه غالبًا بوحدة ملجم/لتر. لا يحدد وحده نوع الأملاح أو وجود الملوثات الميكروبية أو صلاحية الماء للشرب.</p></article>
+<article class="card"><h3>التوصيل الكهربائي EC</h3><p>يقيس قدرة الماء على توصيل التيار، وترتبط قراءته عادة بتركيز الأيونات الذائبة. هو مؤشر مساعد وليس بديلًا عن التحليل الكامل.</p></article>
+<article class="card"><h3>العكارة</h3><p>تنتج عن جسيمات دقيقة عالقة مثل الطمي أو المواد العضوية. ارتفاعها قد يؤثر في كفاءة التطهير، ويحتاج تفسيرها إلى قياس.</p></article>
+<article class="card"><h3>الملوثات الميكروبية</h3><p>قد تشمل بكتيريا أو فيروسات أو طفيليات. لا يمكن رؤيتها بالعين، ويُتحقق منها باختبارات معملية معتمدة.</p></article>
+<article class="card"><h3>النترات</h3><p>قد تصل للمياه من مصادر زراعية أو صرفية. لا يمكن استنتاج تركيزها من الطعم أو اللون، وتحتاج إلى تحليل كيميائي.</p></article>
+<article class="card"><h3>الحديد والمنجنيز</h3><p>قد يسببان تغيرات في اللون أو الترسبات أو الطعم، لكن المظهر وحده لا يثبت وجودهما؛ يلزم فحص العينة.</p></article>
+<article class="card"><h3>التداخل بين الملوحة والعسر</h3><p>الملوحة والعسر مفهومان مختلفان. العسر يرتبط أساسًا بالكالسيوم والمغنيسيوم، أما الملوحة فتشير إلى أملاح ذائبة متعددة.</p></article>
+<article class="card"><h3>التآكل والترسب</h3><p>قد تتأثر المواسير بدرجة الحموضة وتركيب المياه وعمر الشبكة. لا تستخدم مواد كيميائية لمعالجة الشبكات دون مختص.</p></article>
+<article class="card"><h3>أخذ العينات</h3><p>تتطلب العينة الصحيحة عبوة مناسبة وإجراءات جمع وحفظ ونقل محددة حسب نوع التحليل. اتبع تعليمات المعمل أو الجهة المختصة.</p></article>
+</div></div></section>
+
+<section class="section" id="tools"><div class="wrap">
+<div class="sectionhead"><span class="eyebrow">INTERACTIVE LEARNING TOOLS</span><h2>أدوات تفاعلية</h2><p>أدوات تعليمية مبسطة تعمل داخل المتصفح. نتائجها تقديرية للتوعية ولا تمثل قياسًا هندسيًا أو صحيًا.</p></div>
+<div class="problem">
+<div class="info-panel"><h3>حاسبة تقديرية لتوفير المياه</h3><p>أدخل عدد مرات حدوث سلوك ترشيد يوميًا، والكمية التقريبية التي يمكن توفيرها في المرة الواحدة.</p>
+<div class="field"><label for="saveCount">عدد المرات يوميًا</label><input id="saveCount" type="number" min="0" max="1000" value="5"></div>
+<div class="field"><label for="saveLitres">لترات موفّرة في كل مرة (تقديرك)</label><input id="saveLitres" type="number" min="0" max="1000" value="2"></div>
+<button class="btn" id="calcSave" type="button">احسب التوفير التقديري</button><div class="tool-result" id="saveResult" aria-live="polite">أدخل القيم واضغط على الحساب لعرض النتيجة.</div></div>
+<div class="info-panel"><h3>اختبر معلوماتك</h3><p id="quizQuestion">هل يمكن تحديد صلاحية مياه الشرب من الطعم فقط؟</p><div id="quizOptions">
+<button class="quiz-option" data-correct="false">نعم، الطعم كافٍ</button>
+<button class="quiz-option" data-correct="true">لا، يلزم فحص مناسب</button>
+<button class="quiz-option" data-correct="false">نعم، إذا كانت شفافة</button>
+</div><div class="tool-result" id="quizFeedback">اختر إجابة لمعرفة التفسير.</div><button class="small-btn" id="nextQuestion" type="button">السؤال التالي</button></div>
+</div>
+<div class="sectionhead" style="margin-top:38px"><h2>قاموس مصطلحات المياه</h2><p>ابحث عن المصطلح لفهم معناه بسرعة.</p></div>
+<input class="searchbar" id="termSearch" type="search" placeholder="ابحث: ملوحة، عسر، عكارة، تحلية...">
+<div class="grid" id="termsGrid">
+<article class="card term"><h3>الملوحة</h3><p>وجود أملاح ذائبة في الماء.</p></article>
+<article class="card term"><h3>العسر</h3><p>خاصية ترتبط غالبًا بأيونات الكالسيوم والمغنيسيوم.</p></article>
+<article class="card term"><h3>العكارة</h3><p>مقياس لمدى تعكر الماء بسبب الجسيمات العالقة.</p></article>
+<article class="card term"><h3>التحلية</h3><p>عمليات تقليل الأملاح الذائبة من المياه المالحة أو قليلة الملوحة.</p></article>
+<article class="card term"><h3>التطهير</h3><p>عملية تستهدف تعطيل أو تقليل الكائنات الممرضة وفق ضوابط.</p></article>
+<article class="card term"><h3>الخزان الجوفي</h3><p>تكوين جيولوجي يسمح بتخزين المياه ونقلها بكميات قابلة للاستخراج.</p></article>
+<article class="card term"><h3>إعادة الاستخدام</h3><p>استخدام مياه معالجة لغرض مناسب وفق معايير محددة.</p></article>
+<article class="card term"><h3>التوصيل الكهربائي</h3><p>مؤشر يرتبط بوجود الأيونات الذائبة في الماء.</p></article>
+<article class="card term"><h3>المياه الرمادية</h3><p>مياه ناتجة عن بعض الاستخدامات المنزلية، ولا تشمل عادة مياه المراحيض.</p></article>
+</div>
+</div></section>
+
+<section class="section" id="action"><div class="wrap">
+<div class="sectionhead"><span class="eyebrow">PRACTICAL RESPONSE</span><h2>ماذا يمكن أن نفعل؟</h2><p>الحلول تختلف حسب السبب؛ وهذه أمثلة على مستويات العمل الممكنة.</p></div>
+<div class="grid">
+<article class="card"><div class="ico">🏠</div><h3>على مستوى المنزل</h3><p>فحص التسربات، تنظيف خزانات المياه وفق إرشادات مختصين، عدم خلط مواد التنظيف، ومتابعة أي تغير غير معتاد.</p></article>
+<article class="card"><div class="ico">🤝</div><h3>على مستوى المجتمع</h3><p>تسجيل الملاحظات بدقة، تجنب نشر الشائعات، توعية الجيران بقنوات الإبلاغ الرسمية، وحماية مصادر المياه من المخلفات.</p></article>
+<article class="card"><div class="ico">🧪</div><h3>على المستوى الفني</h3><p>تحليل عينات معتمدة، مراجعة الشبكات، تحديد مصدر التلوث، واختيار المعالجة المناسبة بواسطة الجهات المؤهلة.</p></article>
+</div>
+<div class="note">لا تنفذ معالجة منزلية عشوائية لمياه يُشتبه في تلوثها. الغلي أو الفلاتر المنزلية لا تزيل جميع أنواع الملوثات، ويجب اتباع توجيه الجهة الصحية أو شركة المياه.</div>
+</div></section>
+
+<section class="section" id="workflow"><div class="wrap"><div class="sectionhead"><span class="eyebrow">HOW IT WORKS</span><h2>كيف تتحول الملاحظة إلى متابعة منظمة؟</h2><p>مسار واضح يحافظ على دقة المعلومات ولا يخلط بين البلاغات والنتائج الفنية.</p></div><div class="steps"><div class="step"><h3>رصد الملاحظة</h3><p>لاحظ وصف المشكلة دون مبالغة أو استنتاج غير مؤكد.</p></div><div class="step"><h3>تسجيل البيانات</h3><p>أدخل المنطقة والتاريخ ونوع الملاحظة ووصفًا مختصرًا.</p></div><div class="step"><h3>مراجعة وتصنيف</h3><p>رتّب البلاغات حسب النوع والمكان، مع التحقق من المعلومات.</p></div><div class="step"><h3>إحالة ومتابعة</h3><p>تواصل مع الجهة المختصة وتابع ما يصدر عنها من رد رسمي.</p></div></div></div></section>
+<section class="section" id="reports"><div class="wrap"><div class="sectionhead"><span class="eyebrow">COMMUNITY OBSERVATION DESK</span><h2>مركز البلاغات والملاحظات</h2><p>سجّل ملاحظة تجريبية داخل هذا النموذج، ثم استعرضها وصنّفها. في هذه النسخة تُحفظ البيانات محليًا على جهازك فقط ولا تُرسل إلى جهة حكومية.</p></div><div class="toolbox"><form class="formbox" id="reportForm"><h3>＋ تسجيل ملاحظة جديدة</h3><div class="field"><label for="area">المحافظة / المنطقة</label><input id="area" required maxlength="70" placeholder="مثال: الغربية – طنطا"></div><div class="field"><label for="kind">نوع الملاحظة</label><select id="kind" required><option value="">اختر التصنيف</option><option>تغير في الطعم أو الرائحة</option><option>تغير في اللون أو العكارة</option><option>انقطاع أو ضعف الإمداد</option><option>اشتباه تسرب مياه</option><option>ملاحظة متعلقة بالصرف</option><option>استفسار أو ملاحظة أخرى</option></select></div><div class="field"><label for="date">تاريخ الملاحظة</label><input id="date" type="date" required></div><div class="field"><label for="details">وصف مختصر (دون بيانات شخصية)</label><textarea id="details" required maxlength="500" placeholder="اكتب ما لاحظته ومتى ظهر..."></textarea></div><button class="btn" type="submit">حفظ الملاحظة على هذا الجهاز</button><p class="muted" style="font-size:10px">لا تكتب اسمك أو رقم هاتفك أو عنوان منزلك بالتفصيل. لا تستخدم النموذج للطوارئ.</p></form><div class="listbox"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h3 style="margin:0">سجل الملاحظات</h3><span class="tag" id="count">0 ملاحظة</span></div><div class="filters"><button class="filter active" data-filter="الكل">الكل</button><button class="filter" data-filter="تغير في الطعم أو الرائحة">الطعم والرائحة</button><button class="filter" data-filter="تغير في اللون أو العكارة">اللون والعكارة</button><button class="filter" data-filter="انقطاع أو ضعف الإمداد">الإمداد</button><button class="filter" data-filter="أخرى">أخرى</button></div><div id="reportsList"><div class="empty">لا توجد ملاحظات مسجلة بعد. يمكنك إضافة أول ملاحظة.</div></div><div class="report-actions"><button class="filter" id="exportReports" type="button">تصدير السجل CSV</button><button class="filter" id="printPage" type="button">طباعة الصفحة</button><button class="filter" id="clearReports" type="button">مسح الملاحظات المحفوظة</button></div></div></div></div></section>
+<section class="section" id="guide"><div class="wrap"><div class="sectionhead"><span class="eyebrow">RESPONSIBLE WATER GUIDE</span><h2>دليل التصرف المسؤول</h2><p>خطوات عامة للتعامل مع الملاحظات دون تعريض نفسك أو الآخرين للخطر.</p></div><div class="faq"><details><summary>ماذا أفعل إذا تغير طعم المياه أو رائحتها؟</summary><p>لا تعتمد على التذوق لتحديد السلامة. تجنب استخدام المياه محل الشك للشرب أو إعداد الطعام إلى أن تتلقى توجيهًا موثوقًا، وتواصل مع شركة المياه أو الجهة المحلية المختصة.</p></details><details><summary>هل الطعم المالح يثبت ارتفاع الملوحة؟</summary><p>لا يكفي الطعم لتحديد تركيز الأملاح أو صلاحية المياه. يلزم قياس مناسب وتحليل لدى جهة أو معمل معتمد.</p></details><details><summary>هل كل المياه الجوفية غير صالحة؟</summary><p>لا. تختلف جودة المياه الجوفية من مكان لآخر، وتتحدد وفق نتائج التحليل والمعايير المعتمدة، وليس لمجرد كون مصدرها جوفيًا.</p></details><details><summary>كيف أتعامل مع تسرب مياه؟</summary><p>ابتعد عن تجمعات المياه قرب مصادر الكهرباء، ولا تحاول إصلاح خطوط عامة بنفسك. أبلغ شركة المياه أو الجهة المحلية المختصة.</p></details><details><summary>كيف أوفر المياه في المنزل؟</summary><p>راقب التسربات، واستخدم المياه بقدر الحاجة، وشغّل الغسالات عند الحمولة المناسبة، واختر أدوات ترشيد موثوقة عند الإمكان.</p></details><details><summary>هل البلاغ هنا يصل إلى المسؤولين؟</summary><p>لا. هذه نسخة عرض تعليمية تحفظ البلاغات على الجهاز نفسه. الإبلاغ الرسمي يكون عبر قنوات شركة المياه أو الجهات الحكومية المعتمدة.</p></details></div></div></section>
+<section class="section"><div class="wrap"><div class="card" style="text-align:center;padding:34px;background:linear-gradient(120deg,#123b4b,#102338)"><div class="eyebrow">OUR MESSAGE</div><h2 style="font-size:28px;margin:8px">كل قطرة لها قيمة، وكل معلومة دقيقة تصنع فرقًا.</h2><p class="muted" style="max-width:700px;margin:0 auto">مِيَاهُنَا مبادرة رقمية توعوية وتنظيمية؛ هدفها دعم ثقافة المعرفة والمسؤولية المجتمعية تجاه المياه، لا استبدال المختبرات أو الجهات الرسمية.</p></div></div></section>
+</main>
+
+<section class="section" id="sources"><div class="wrap">
+<div class="sectionhead"><span class="eyebrow">TRANSPARENCY & REFERENCES</span><h2>المراجع وحدود المنصة</h2><p>نعتمد في تطوير المعرفة على مصادر علمية ورسمية، ونفصل بين التوعية والقياس الفني.</p></div>
+<div class="grid">
+<article class="card"><h3>منظمة الصحة العالمية</h3><p>إرشادات جودة مياه الشرب وإدارة المخاطر الصحية.</p><a class="pill" href="https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/water-safety-and-quality/drinking-water-quality-guidelines" target="_blank" rel="noopener">فتح مرجع جودة مياه الشرب ↗</a></article>
+<article class="card"><h3>وزارة الموارد المائية والري المصرية</h3><p>المعلومات والاستراتيجيات والإعلانات الرسمية المتعلقة بإدارة الموارد المائية.</p><a class="pill" href="https://www.mwri.gov.eg/" target="_blank" rel="noopener">الموقع الرسمي ↗</a></article>
+<article class="card"><h3>وزارة الإسكان والمرافق والمجتمعات العمرانية</h3><p>بوابة الوزارة للمعلومات المتعلقة بالمرافق ومشروعات مياه الشرب والصرف.</p><a class="pill" href="https://mhuc.gov.eg/" target="_blank" rel="noopener">الموقع الرسمي ↗</a></article>
+</div>
+<div class="note">المصادر روابط مرجعية عامة. يجب مراجعة أحدث إصدار وتاريخ النشر قبل اقتباس أي رقم أو معيار في تقرير المسابقة. لا تمثل مِيَاهُنَا جهة حكومية أو معملًا، ولا ترسل البلاغات تلقائيًا إلى أي جهة.</div>
+</div></section>
+
+<footer class="footer"><div class="wrap footrow"><div><b>MALEK TECH</b><div>مِيَاهُنَا — مشروع توعوي وتنظيمي للمياه</div></div><div>© 2026 MALEK TECH. جميع الحقوق محفوظة.</div><div>المعرفة • التنظيم • الاستدامة</div></div></footer>
+<div class="quick-nav" aria-label="تنقل سريع"><a href="#home" title="العودة إلى الرئيسية">⌂ الرئيسية</a><button type="button" id="exitGuide" title="إنهاء العرض">إنهاء العرض</button></div><div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s), list=$('#reportsList'), count=$('#count');let reports=[];let active='الكل';
+try{reports=JSON.parse(localStorage.getItem('miyahna_reports')||'[]');if(!Array.isArray(reports))reports=[]}catch(e){reports=[]}
+const localDate=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+$('#date').value=localDate();
+function toast(msg){let t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)}
+function persist(){try{localStorage.setItem('miyahna_reports',JSON.stringify(reports));return true}catch(e){toast('تعذر الحفظ؛ قد تكون مساحة المتصفح ممتلئة.');return false}}
+function render(){let shown=active==='الكل'?reports:reports.filter(r=>active==='أخرى'? !['تغير في الطعم أو الرائحة','تغير في اللون أو العكارة','انقطاع أو ضعف الإمداد'].includes(r.kind):r.kind===active);count.textContent=reports.length+' ملاحظة';if(!shown.length){list.innerHTML='<div class="empty">لا توجد ملاحظات في هذا التصنيف.</div>';return}list.innerHTML=shown.slice().reverse().map(r=>`<article class="report"><div class="reporttop"><strong>${escapeHTML(r.kind)}</strong><span class="status">ملاحظة مجتمعية</span></div><small>${escapeHTML(r.area)} • ${escapeHTML(r.date)}</small><p style="font-size:12px;color:#b8cbd5;margin:8px 0 0">${escapeHTML(r.details)}</p><div class="report-actions"><button class="small-btn" data-delete="${r.id}">حذف هذه الملاحظة</button></div></article>`).join('')}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('#reportForm').addEventListener('submit',e=>{e.preventDefault();let r={id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),area:$('#area').value.trim(),kind:$('#kind').value,date:$('#date').value,details:$('#details').value.trim()};if(!r.area||!r.kind||!r.date||!r.details){toast('أكمل البيانات المطلوبة أولًا.');return}reports.push(r);if(persist()){e.target.reset();$('#date').value=localDate();active='الكل';document.querySelectorAll('.filter[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter==='الكل'));render();toast('تم حفظ الملاحظة على هذا الجهاز');}});
+list.addEventListener('click',e=>{const b=e.target.closest('[data-delete]');if(!b)return;reports=reports.filter(r=>r.id!==b.dataset.delete);persist();render();toast('تم حذف الملاحظة');});
+document.querySelectorAll('.filter[data-filter]').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;document.querySelectorAll('.filter[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}));
+$('#clearReports').addEventListener('click',()=>{if(confirm('هل تريد مسح جميع الملاحظات المحفوظة على هذا الجهاز؟')){reports=[];localStorage.removeItem('miyahna_reports');render();toast('تم مسح السجل المحلي')}});
+$('#exportReports').addEventListener('click',()=>{if(!reports.length){toast('لا توجد ملاحظات لتصديرها.');return}const rows=[['المنطقة','النوع','التاريخ','الوصف'],...reports.map(r=>[r.area,r.kind,r.date,r.details])];const csv='\uFEFF'+rows.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='miyahna-observations.csv';a.click();URL.revokeObjectURL(url);toast('تم تجهيز ملف CSV');});
+$('#printPage').addEventListener('click',()=>window.print());
+$('#menuBtn').addEventListener('click',()=>$('#links').classList.toggle('open'));document.querySelectorAll('#links a').forEach(a=>a.addEventListener('click',()=>$('#links').classList.remove('open')));
+$('#calcSave').addEventListener('click',()=>{const n=Number($('#saveCount').value),l=Number($('#saveLitres').value);if(!Number.isFinite(n)||!Number.isFinite(l)||n<0||l<0||n>1000||l>1000){$('#saveResult').textContent='أدخل أرقامًا صحيحة بين صفر و1000.';return}const day=n*l;$('#saveResult').textContent=`التوفير التقديري: ${day.toLocaleString('ar-EG')} لتر يوميًا، و${(day*30).toLocaleString('ar-EG')} لتر خلال 30 يومًا إذا استمر السلوك بنفس المعدل.`});
+const questions=[
+{q:'هل يمكن تحديد صلاحية مياه الشرب من الطعم فقط؟',o:['نعم، الطعم كافٍ','لا، يلزم فحص مناسب','نعم، إذا كانت شفافة'],a:1,why:'الطعم واللون والرائحة لا تكشف جميع الملوثات؛ يلزم تحليل مناسب.'},
+{q:'ما العنصران المرتبطان غالبًا بعسر المياه؟',o:['الكالسيوم والمغنيسيوم','الأكسجين والنيتروجين','الذهب والفضة'],a:0,why:'العسر يرتبط أساسًا بأيونات الكالسيوم والمغنيسيوم.'},
+{q:'هل كل المياه الجوفية غير صالحة للشرب؟',o:['نعم دائمًا','لا، تختلف حسب التحليل','يمكن معرفة ذلك من العمق فقط'],a:1,why:'تختلف الجودة حسب الخزان والظروف المحلية ونتائج التحاليل.'},
+{q:'ماذا يعني TDS بصورة عامة؟',o:['درجة حرارة الماء','مجموع المواد الذائبة','سرعة تدفق المياه'],a:1,why:'TDS مؤشر لمجموع المواد الذائبة، ولا يكفي وحده للحكم على السلامة.'},
+{q:'ما التصرف الأفضل عند ملاحظة تغير غير معتاد بالمياه؟',o:['نشر استنتاج دون تحقق','إضافة مواد كيميائية عشوائيًا','توثيق الملاحظة والتواصل مع الجهة المختصة'],a:2,why:'التوثيق والتواصل مع الجهة المختصة أفضل من التخمين أو المعالجة العشوائية.'}
+];let qi=0,score=0,answered=false;
+function showQuestion(){const q=questions[qi];$('#quizQuestion').textContent=`${qi+1}/${questions.length} — ${q.q}`;$('#quizOptions').innerHTML=q.o.map((v,i)=>`<button class="quiz-option" data-answer="${i}">${v}</button>`).join('');$('#quizFeedback').textContent='اختر إجابة لمعرفة التفسير.';answered=false}
+$('#quizOptions').addEventListener('click',e=>{const b=e.target.closest('[data-answer]');if(!b||answered)return;answered=true;const q=questions[qi],ok=Number(b.dataset.answer)===q.a;if(ok)score++;$('#quizFeedback').textContent=(ok?'إجابة صحيحة. ':'ليست الإجابة الصحيحة. ')+q.why;$('#quizOptions').querySelectorAll('button').forEach(x=>x.disabled=true);});
+$('#nextQuestion').addEventListener('click',()=>{if(!answered){toast('اختر إجابة أولًا.');return}if(qi===questions.length-1){$('#quizQuestion').textContent=`انتهى الاختبار: نتيجتك ${score} من ${questions.length}.`;$('#quizOptions').innerHTML='<button class="quiz-option" id="restartQuiz">إعادة الاختبار</button>';$('#quizFeedback').textContent='راجع التفسيرات ثم حاول مرة أخرى.';$('#nextQuestion').disabled=true;return}qi++;showQuestion();});
+$('#quizOptions').addEventListener('click',e=>{if(e.target.id==='restartQuiz'){qi=0;score=0;$('#nextQuestion').disabled=false;showQuestion()}});
+$('#termSearch').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();document.querySelectorAll('.term').forEach(card=>card.hidden=!card.textContent.toLowerCase().includes(q))});
+showQuestion();render();
+
+const mediaSteps=[
+'1. التبخر: تسخّن الشمس المياه فيتحول جزء منها إلى بخار يصعد إلى الهواء.',
+'2. التكاثف: يبرد بخار الماء في الجو ويتحول إلى قطرات صغيرة تكوّن السحب.',
+'3. الهطول: عندما تكبر قطرات الماء و تصبح أثقل، قد تسقط على هيئة مطر أو ثلج أو بَرَد.',
+'4. التجمع: تتجمع المياه في الأنهار والبحيرات والبحار، ويتسرب جزء منها إلى باطن الأرض.'
+];
+let mediaTimer=null,mediaIndex=0;
+function setMediaStep(){const el=document.getElementById('mediaCaption');if(el)el.textContent=mediaSteps[mediaIndex]}
+document.getElementById('playMedia')?.addEventListener('click',()=>{if(mediaTimer)return;setMediaStep();mediaTimer=setInterval(()=>{mediaIndex=(mediaIndex+1)%mediaSteps.length;setMediaStep()},3000)});
+document.getElementById('pauseMedia')?.addEventListener('click',()=>{clearInterval(mediaTimer);mediaTimer=null});
+document.getElementById('restartMedia')?.addEventListener('click',()=>{clearInterval(mediaTimer);mediaTimer=null;mediaIndex=0;setMediaStep()});
+document.getElementById('exitGuide')?.addEventListener('click',()=>{const ok=confirm('لإنهاء العرض، يمكنك إغلاق علامة تبويب الموقع من المتصفح. هل تريد العودة إلى أعلى الصفحة أولًا؟');if(ok)window.scrollTo({top:0,behavior:'smooth'})});
+
+</script></body></html>
