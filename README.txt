@@ -1,47 +1,9 @@
-مِيَاهُنَا | MIYAHNA — MALEK TECH
-================================
+MIYAHNA | MALEK TECH
 
-نبذة
-منصة توعوية وتنظيمية تعليمية لفهم تحديات المياه، خصوصًا مصادر المياه وجودتها والملوحة والتلوث والترشيد، مع سجل محلي للملاحظات وأدوات تعلم تفاعلية.
+Version: 3.2 — Recent Shot visual direction
 
-التشغيل
-1) فك ضغط الملف.
-2) افتح index.html باستخدام Chrome أو Edge أو Firefox.
-3) لا تحتاج إلى تثبيت برنامج أو تسجيل حساب أو إدخال مفتاح API.
-4) يفضّل الاتصال بالإنترنت لتحميل خط Cairo وفتح المراجع الخارجية. يعمل المحتوى الأساسي دون اتصال بعد توفر الملفات محليًا.
+This package contains the MIYAHNA single-page website source (index.html), the local reference water-wave crop used in the hero section, and this note. The existing Readex Pro typography has been retained.
 
-التقنيات
-- HTML5 لبنية الصفحات.
-- CSS3 للتصميم المتجاوب.
-- JavaScript للتفاعلات.
-- localStorage لحفظ سجل الملاحظات على نفس المتصفح والجهاز.
-- CSV لتصدير الملاحظات يدويًا.
+The landing-page presentation has been revised toward the supplied light-blue Recent Shot reference, using the supplied navy/blue palette. Existing project sections, navigation anchors, local report storage, CSV export, calculator, quiz, and water-cycle presentation scripts remain in the source.
 
-الوظائف
-- موسوعة مبسطة عن المياه ومشكلاتها.
-- قسم عن مصادر المياه والتحديات في مصر.
-- قاموس مصطلحات قابل للبحث.
-- حاسبة توعوية تقديرية لتوفير المياه.
-- اختبار معلومات تفاعلي.
-- نموذج ملاحظات مع تصنيف وحذف وتصدير CSV.
-- طباعة الصفحة.
-
-حدود مهمة
-- البلاغات لا تُرسل إلى جهة حكومية؛ تحفظ محليًا على الجهاز والمتصفح نفسه.
-- لا توجد قاعدة بيانات مركزية أو حسابات مستخدمين أو لوحة تحكم حكومية.
-- المنصة لا تقيس الملوحة أو TDS ولا تحدد صلاحية المياه للشرب.
-- لا تستخدم نتائج الحاسبة أو الاختبار لاتخاذ قرار صحي أو فني.
-- تحليل المياه وأعمال المعالجة يجب أن تتم بواسطة جهات ومعامل مختصة.
-
-الهوية
-MALEK TECH
-A community water-awareness and knowledge project.
-
-
-إضافات الإصدار المجهز للمسابقة:
-- قسم مستقل يوضح أهداف المشروع الستة.
-- عرض بصري متحرك لدورة المياه مع تشغيل وإيقاف وإعادة.
-- رسوم توضيحية متجهية مدمجة داخل الصفحة ولا تحتاج ملفات صور خارجية.
-- شريط تنقل سريع للعودة إلى الصفحة الرئيسية.
-- تنبيه إرشادي عند إنهاء العرض.
-- توضيح أن الرسوم تعليمية وليست بيانات قياس حقيقية.
+To preview: open index.html in a modern browser. Keep the assets folder beside index.html. An internet connection is required to load the Google Fonts stylesheet; the browser fallback will be used otherwise.
