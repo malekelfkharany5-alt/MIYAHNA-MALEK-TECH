@@ -17,6 +17,17 @@
 @media(max-width:850px){.hero-top{grid-template-columns:1fr;gap:20px;padding-top:48px}.hero-side{width:auto;flex-direction:row;flex-wrap:wrap;justify-content:flex-start}.hero-art{height:210px}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.toolbox{grid-template-columns:1fr}}
 @media(max-width:600px){.top:before{top:-92px;font-size:84px}.top{top:auto;margin-top:130px;border-radius:13px 13px 0 0}.nav{min-height:60px;padding:0 13px}.brand b{font-size:14px}.brand small{font-size:8px}.links{display:none;position:absolute;top:60px;right:0;left:0;background:#fff;border:1px solid var(--line);padding:14px;border-radius:0 0 12px 12px;flex-direction:column;align-items:flex-start;gap:9px;box-shadow:0 10px 22px rgba(5,38,89,.08)}.links.open{display:flex}.navbtn{display:block}.hero{border-radius:0 0 14px 14px}.hero-top{padding:35px 22px 25px;min-height:0}.hero h1{font-size:34px;margin:12px 0}.lead{font-size:12px}.hero-art{height:165px}.grid,.problem,.faq{grid-template-columns:1fr}.section{padding:39px 0}.sectionhead h2{font-size:22px}.steps{gap:8px}.step{padding:13px}.stats{gap:8px}.stat{padding:12px}.kpi-grid{grid-template-columns:1fr}.card{padding:17px}.quick-nav{bottom:8px;right:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Real photography gallery — added without changing the existing type system */
+.photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.photo-card{overflow:hidden;padding:0;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(5,38,89,.045)}
+.photo-card img{display:block;width:100%;height:178px;object-fit:cover;background:#eaf4fa}
+.photo-copy{padding:14px 15px 15px}
+.photo-copy h3{margin:0 0 5px;font-size:14px;color:var(--ink);font-weight:600}
+.photo-copy p{margin:0 0 8px;color:#6b7f90;font-size:11px;line-height:1.8}
+.photo-credit{font-size:10px;color:#577b9e;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.photo-grid{grid-template-columns:1fr}.photo-card img{height:205px}}
 </style></head>
 <body>
 <div class="ocean-scene" aria-hidden="true"><div class="ocean-glow"></div><div class="ocean-wave wave-one"></div><div class="ocean-wave wave-two"></div><div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div><div class="bubble b4"></div></div>
@@ -75,6 +86,16 @@
 <article class="card"><div class="ico">↯</div><h3>تغير اللون أو الرائحة</h3><p>قد ينتج عن أعمال صيانة أو صدأ أو مواد عضوية أو أسباب أخرى. لا ينبغي افتراض السبب دون فحص. أبلغ الجهة المختصة إذا لاحظت تغيرًا غير معتاد.</p></article>
 <article class="card"><div class="ico">♧</div><h3>ترشيد الاستهلاك</h3><p>إصلاح التسربات، وإغلاق الصنبور عند عدم الحاجة، واستخدام أدوات موفرة، وري النباتات في الأوقات المناسبة، كلها ممارسات تقلل الهدر وتحافظ على المورد.</p></article>
 </div></div></section>
+
+<section class="section" id="photo-stories"><div class="wrap">
+<div class="sectionhead"><span class="eyebrow">WATER IN REAL LIFE</span><h2>المياه في صور من الواقع</h2><p>صور فوتوغرافية حقيقية توضح بعض القضايا التي تتناولها المنصة، من ترشيد الاستهلاك إلى حماية المصادر والمعالجة.</p></div>
+<div class="photo-grid">
+<article class="photo-card"><img src="https://images.pexels.com/photos/7579012/pexels-photo-7579012.jpeg?cs=srgb&amp;dl=pexels-kindelmedia-7579012.jpg&amp;fm=jpg" alt="صنبور مياه جارٍ في حوض" loading="lazy" decoding="async"><div class="photo-copy"><h3>ترشيد استهلاك المياه</h3><p>إغلاق الصنبور عند عدم الحاجة وإصلاح التسربات يقللان الهدر اليومي.</p><a class="photo-credit" href="https://www.pexels.com/photo/water-flowing-from-a-faucet-7579012/" target="_blank" rel="noopener">الصورة: Kindel Media / Pexels ↗</a></div></article>
+<article class="photo-card"><img src="https://images.pexels.com/photos/12308283/pexels-photo-12308283.jpeg?cs=srgb&amp;dl=pexels-budget-bizar-92378004-12308283.jpg&amp;fm=jpg" alt="مخلفات بلاستيكية في مجرى مائي" loading="lazy" decoding="async"><div class="photo-copy"><h3>التلوث المائي</h3><p>المخلفات التي تصل إلى المجاري المائية تهدد البيئة وتزيد صعوبة حماية المصادر.</p><a class="photo-credit" href="https://www.pexels.com/photo/waste-on-river-water-12308283/" target="_blank" rel="noopener">الصورة: Budget Bizar / Pexels ↗</a></div></article>
+<article class="photo-card"><img src="https://images.pexels.com/photos/16250499/pexels-photo-16250499.jpeg?cs=srgb&amp;dl=pexels-simon-waititu-382865984-16250499.jpg&amp;fm=jpg" alt="تربة جافة متشققة بسبب الجفاف" loading="lazy" decoding="async"><div class="photo-copy"><h3>الجفاف وندرة المياه</h3><p>تشقق التربة أحد المشاهد المرتبطة بالجفاف ونقص المياه في بعض البيئات.</p><a class="photo-credit" href="https://www.pexels.com/photo/cracked-earth-in-drought-16250499/" target="_blank" rel="noopener">الصورة: Simon Waititu / Pexels ↗</a></div></article>
+<article class="photo-card"><img src="https://images.pexels.com/photos/35425761/pexels-photo-35425761.jpeg?cs=srgb&amp;dl=pexels-giantasparagus-35425761.jpg&amp;fm=jpg" alt="منشأة لمعالجة المياه من منظور علوي" loading="lazy" decoding="async"><div class="photo-copy"><h3>معالجة المياه</h3><p>منشآت المعالجة جزء من منظومة حماية جودة المياه وإعادة استخدامها وفق المعايير.</p><a class="photo-credit" href="https://www.pexels.com/photo/aerial-view-of-water-treatment-facility-infrastructure-35425761/" target="_blank" rel="noopener">الصورة: Giant Asparagus / Pexels ↗</a></div></article>
+</div><div class="note">مصادر الصور: Pexels. الصور فوتوغرافية منشورة بترخيص مجاني وفق صفحاتها وقت الإضافة؛ روابط المصورين والمصادر مرفقة أسفل كل صورة.</div>
+</div></section>
 
 <section class="section" id="egypt"><div class="wrap">
 <div class="sectionhead"><span class="eyebrow">EGYPT WATER CONTEXT</span><h2>المياه في مصر: الصورة الأكبر</h2>
