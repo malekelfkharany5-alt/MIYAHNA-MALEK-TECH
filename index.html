@@ -54,6 +54,25 @@
 @keyframes sunPulse{from{opacity:.72;transform:scale(.97)}to{opacity:1;transform:scale(1.05)}}
 @media(prefers-reduced-motion:reduce){.hero-art,.hero-art:after,.ocean-wave,.ocean-glow,.bubble,.visual-stage.is-playing *{animation:none!important}}
 
+
+/* Simple full-width section accordions — flat, quiet, non-glossy */
+.section{padding:13px 0;margin:0}
+.section .wrap{display:block}
+.section-toggle{width:100%;min-height:76px;display:flex;align-items:center;gap:16px;padding:13px 18px;border:1px solid #d8e6ef;border-radius:8px;background:#fff;color:var(--ink);text-align:right;cursor:pointer;box-shadow:none;transition:background .16s,border-color .16s}
+.section-toggle:hover{background:#f7fbfe;border-color:#b9d0df}
+.section-toggle:focus-visible,.navbtn:focus-visible{outline:3px solid #7da0ca;outline-offset:3px}
+.section-toggle .section-icon{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border:1px solid #d7e5ef;border-radius:6px;background:#f6fbff;color:#17466f}
+.section-toggle .section-icon svg{width:25px;height:25px;display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.section-toggle .section-label{font-size:15px;font-weight:600;line-height:1.5}
+.section-toggle .section-hint{display:block;margin-top:2px;color:#7a8d9d;font-size:10px;font-weight:400}
+.section-toggle .section-chevron{margin-right:auto;color:#526b82;font-size:18px;transition:transform .18s}
+.section-toggle[aria-expanded="true"] .section-chevron{transform:rotate(180deg)}
+.section-panel{padding:24px 0 8px}
+.section-panel[hidden]{display:none}
+.section-panel .sectionhead{margin-bottom:20px}
+@media(max-width:600px){.section{padding:8px 0}.section-toggle{min-height:68px;padding:10px 12px;gap:12px;border-radius:7px}.section-toggle .section-icon{width:42px;height:42px;flex-basis:42px}.section-toggle .section-label{font-size:13px}.section-panel{padding:17px 0 5px}}
+@media(prefers-reduced-motion:reduce){.section-toggle,.section-toggle .section-chevron{transition:none}}
+
 </style></head>
 <body>
 <div class="ocean-scene" aria-hidden="true"><div class="ocean-glow"></div><div class="ocean-wave wave-one"></div><div class="ocean-wave wave-two"></div><div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div><div class="bubble b4"></div></div>
@@ -260,5 +279,68 @@ document.getElementById('playMedia')?.addEventListener('click',startMedia);
 document.getElementById('pauseMedia')?.addEventListener('click',stopMedia);
 document.getElementById('restartMedia')?.addEventListener('click',()=>{stopMedia();mediaIndex=0;setMediaStep();startMedia()});
 document.getElementById('exitGuide')?.addEventListener('click',()=>{const ok=confirm('لإنهاء العرض، يمكنك إغلاق علامة تبويب الموقع من المتصفح. هل تريد العودة إلى أعلى الصفحة أولًا؟');if(ok)window.scrollTo({top:0,behavior:'smooth'})});
+
+
+// Full-width icon accordions: keep every original section and its wording intact.
+(function initSectionAccordions(){
+  const iconPaths={
+    stats:'<path d="M4 19V5M4 19h17"/><path d="M8 15v-4M13 15V7M18 15V4"/>',
+    problem:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 0 1 5 1c0 1.8-2.5 2.1-2.5 4M12 17.5h.01"/>',
+    objectives:'<path d="M12 3 4.5 6v5.5c0 4.5 3.2 7.6 7.5 9.5 4.3-1.9 7.5-5 7.5-9.5V6L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/>',
+    media:'<path d="M3 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M12 3v8m-3-3 3 3 3-3"/>',
+    knowledge:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20M8 7h8M8 10h6"/>',
+    tools:'<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>',
+    action:'<path d="M12 3v18M3 12h18"/><path d="m7 7 10 10M17 7 7 17"/>',
+    workflow:'<rect x="3" y="4" width="7" height="6" rx="1"/><rect x="14" y="14" width="7" height="6" rx="1"/><path d="M10 7h4a3 3 0 0 1 3 3v4M14 17h-4a3 3 0 0 1-3-3v-4"/>',
+    reports:'<path d="M5 3h10l4 4v14H5z"/><path d="M14 3v5h5M8 12h8M8 16h8"/>'
+  };
+  const sections=[...document.querySelectorAll('main .section')];
+  sections.forEach((section,index)=>{
+    const wrap=section.querySelector(':scope > .wrap');
+    if(!wrap)return;
+    const heading=wrap.querySelector('.sectionhead h2');
+    let label=heading?.textContent.trim();
+    if(!label){
+      label=wrap.querySelector('.stats')?'خطوات ومراحل المشروع':'استكشف هذا القسم';
+    }
+    let key=section.id||'';
+    if(!key && wrap.querySelector('.stats'))key='stats';
+    if(key==='problem')key='problem';
+    else if(key==='objectives')key='objectives';
+    else if(key==='media')key='media';
+    else if(key==='knowledge')key='knowledge';
+    else if(key==='tools')key='tools';
+    else if(key==='action')key='action';
+    else if(key==='workflow')key='workflow';
+    else if(key==='reports')key='reports';
+    else if(!iconPaths[key])key='knowledge';
+    const button=document.createElement('button');
+    button.type='button';button.className='section-toggle';
+    button.setAttribute('aria-expanded','false');
+    button.setAttribute('aria-controls','section-panel-'+index);
+    button.innerHTML='<span class="section-icon" aria-hidden="true"><svg viewBox="0 0 24 24">'+iconPaths[key]+'</svg></span><span class="section-label">'+label+'<span class="section-hint">اضغط لعرض المحتوى</span></span><span class="section-chevron" aria-hidden="true">⌄</span>';
+    const panel=document.createElement('div');panel.className='section-panel';panel.id='section-panel-'+index;panel.hidden=true;
+    while(wrap.firstChild)panel.appendChild(wrap.firstChild);
+    wrap.append(button,panel);
+    button.addEventListener('click',()=>{
+      const open=button.getAttribute('aria-expanded')==='true';
+      button.setAttribute('aria-expanded',String(!open));
+      panel.hidden=open;
+      button.querySelector('.section-hint').textContent=open?'اضغط لعرض المحتوى':'اضغط لإخفاء المحتوى';
+    });
+  });
+  // Menu links open the matching accordion so navigation remains useful.
+  document.querySelectorAll('#links a[href^="#"]').forEach(link=>{
+    link.addEventListener('click',()=>{
+      const target=document.querySelector(link.getAttribute('href'));
+      const toggle=target?.querySelector('.section-toggle');
+      const panel=toggle?document.getElementById(toggle.getAttribute('aria-controls')):null;
+      if(toggle&&panel){toggle.setAttribute('aria-expanded','true');panel.hidden=false;toggle.querySelector('.section-hint').textContent='اضغط لإخفاء المحتوى';}
+    });
+  });
+  const menuButton=document.getElementById('menuBtn');
+  menuButton?.setAttribute('aria-expanded','false');
+  menuButton?.addEventListener('click',()=>menuButton.setAttribute('aria-expanded',String(document.getElementById('links')?.classList.contains('open'))));
+})();
 
 </script></body></html>
